@@ -1,5 +1,6 @@
 #include <Wire.h>
 #include "Arduino_SensorKit.h"
+#include "DinoGame.h"
 
 // ================= Pin Definitions (Renamed to avoid UNO R4 macro clash) =================
 const int KNOB_PIN      = A0; // Rotary Potentiometer
@@ -13,11 +14,12 @@ enum SystemState {
   STATE_SET_FOCUS,  // Set Focus Time
   STATE_FOCUSING,   // Focus Timer Running
   STATE_PAUSED,     // Timer Paused
-  STATE_TIME_UP     // Timer Up / Ringing
+  STATE_TIME_UP,    // Timer Up / Ringing
+  STATE_GAME        // Dino Dash mini-game (DinoGame.cpp)
 };
 
 SystemState currentState = STATE_MENU;
-int menuIndex = 0; // 0: Focus Timer, 1: 10s Demo Mode
+int menuIndex = 0; // 0: Focus Timer, 1: 10s Demo Mode, 2: Dino Dash game
 
 // ================= Button Short/Long Press Detection =================
 bool lastBtnState = LOW;
@@ -79,11 +81,12 @@ void loop() {
     lastStableKnob = rawKnob;
   }
 
-  // 2. Detect button events (0: None, 1: Short Press, 2: Long Press)
+  // 2. Detect button events (0: None, 1: Short Press, 2: Long Press, 3: Just Pressed Down)
   int btnEvent = checkButton(now);
 
   // 3. Background Logic: Water Reminder
-  if (needWater && btnEvent == 1) {
+  // (not during the game, where the button is used for jumping)
+  if (needWater && btnEvent == 1 && currentState != STATE_GAME) {
     needWater = false;
     digitalWrite(WATER_LED_PIN, LOW);
     lastWaterDrinkMs = now;
@@ -109,15 +112,24 @@ void loop() {
     case STATE_TIME_UP:
       handleTimeUp(now, btnEvent);
       break;
+    case STATE_GAME:
+      if (dinoUpdate(now, btnEvent) == DINO_EXIT) {
+        goBackToMenu();
+      }
+      break;
   }
 
-  delay(30); 
+  // The game paces its own frames and needs quick button reads, so skip the delay there
+  if (currentState != STATE_GAME) {
+    delay(30);
+  }
 }
 
 // ================= State Handling Functions =================
 
 void handleMenu(int btnEvent) {
-  int newIndex = (lastStableKnob < 512) ? 0 : 1;
+  // The knob range is split into three equal parts, one per menu item
+  int newIndex = constrain(lastStableKnob / 342, 0, 2);
   if (newIndex != menuIndex) {
     menuIndex = newIndex;
     playBeep(900, 15); 
@@ -127,11 +139,14 @@ void handleMenu(int btnEvent) {
   Oled.setCursor(0, 0);
   Oled.print("= STUDY BUDDY = ");
 
-  Oled.setCursor(0, 3);
+  Oled.setCursor(0, 2);
   Oled.print(menuIndex == 0 ? "> Focus Timer   " : "  Focus Timer   ");
 
-  Oled.setCursor(0, 5);
+  Oled.setCursor(0, 4);
   Oled.print(menuIndex == 1 ? "> Demo (10s)    " : "  Demo (10s)    ");
+
+  Oled.setCursor(0, 6);
+  Oled.print(menuIndex == 2 ? "> Dino Dash     " : "  Dino Dash     ");
 
   if (btnEvent == 1) {
     playBeep(1400, 40);
@@ -140,7 +155,7 @@ void handleMenu(int btnEvent) {
       isDemoMode = false;
       waterIntervalMs = 30UL * 60UL * 1000UL;
       currentState = STATE_SET_FOCUS;
-    } else {
+    } else if (menuIndex == 1) {
       isDemoMode = true;
       remainingSeconds = 10;
       waterIntervalMs = 6000;
@@ -148,6 +163,9 @@ void handleMenu(int btnEvent) {
       needWater = false;
       lastTickMs = millis();
       currentState = STATE_FOCUSING;
+    } else {
+      dinoStart(BUZZER_PIN);
+      currentState = STATE_GAME;
     }
   }
 }
@@ -294,6 +312,7 @@ int checkButton(unsigned long now) {
   if (currentBtn == HIGH && lastBtnState == LOW) {
     btnPressTime = now;
     longPressHandled = false;
+    event = 3; // Just pressed down (the game jumps on this; other screens ignore it)
   } else if (currentBtn == HIGH && !longPressHandled) {
     if (now - btnPressTime >= LONG_PRESS_MS) {
       event = 2; 
