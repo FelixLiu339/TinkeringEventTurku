@@ -1,5 +1,7 @@
 #include "DinoGame.h"
 #include "Arduino_SensorKit.h"  // the shared Oled object (U8x8: 16x8 grid of 8x8 tiles)
+#include "src/audio/MusicPlayer.h"
+#include "src/audio/Tunes.h"
 
 // ================= Screen layout =================
 // The OLED is 128x64. Text rows 0-1 (top 16 px) show the score and hints.
@@ -18,7 +20,7 @@ static uint8_t frameBuf[GAME_PAGES][SCREEN_W];
 // ================= Timing and physics (pixels and frames) =================
 static const unsigned long FRAME_MS        = 33;   // ~30 frames per second
 static const float GRAVITY                 = 0.7f;
-static const float JUMP_SPEED              = -6.2f; // ~27 px high, ~0.6 s in the air
+static const float JUMP_SPEED              = -6.2f; // ~24 px high, ~0.6 s in the air
 static const float START_SPEED             = 3.5f;  // scroll speed, px per frame
 static const float MAX_SPEED               = 6.0f;
 static const unsigned long JUMP_BUFFER_MS  = 150;   // a press just before landing still jumps
@@ -112,7 +114,6 @@ struct Obstacle {
 static const int MAX_OBSTACLES = 3;
 
 static Phase phase = PHASE_READY;
-static int buzzer = -1;
 
 static float dinoY;           // top of the dino sprite
 static float dinoV;           // vertical speed (negative = up)
@@ -205,6 +206,7 @@ static void resetRun() {
 static void startRunning(unsigned long now) {
   phase = PHASE_RUNNING;
   lastFrameMs = now;
+  musicPlayLoop(BATTLE_THEME);  // battle music while running
   drawHint("                ");
 }
 
@@ -247,7 +249,7 @@ static void gameOver(unsigned long now) {
   phase = PHASE_OVER;
   overSinceMs = now;
   overArmed = false;
-  tone(buzzer, 180, 350);
+  musicPlayOnce(LOSE_JINGLE);  // the battle music stops; the lose sound plays
   if (score > hiScore) hiScore = score;
   drawScoreLine();
   Oled.setInverseFont(1);
@@ -263,7 +265,7 @@ static void stepFrame(unsigned long now) {
       dinoV = JUMP_SPEED;
       onGround = false;
       jumpQueued = false;
-      tone(buzzer, 1200, 8);
+      musicEffect(1200, 15);
     } else if (now - jumpPressedAt > JUMP_BUFFER_MS) {
       jumpQueued = false;
     }
@@ -295,7 +297,7 @@ static void stepFrame(unsigned long now) {
 
   // Score and difficulty
   unsigned int newScore = (unsigned int)(distance / 8);
-  if (newScore / 100 > score / 100) tone(buzzer, 1800, 30);  // beep every 100 points
+  if (newScore / 100 > score / 100) musicEffect(1800, 30);  // beep every 100 points
   if (newScore != score) {
     score = newScore;
     drawScoreLine();
@@ -310,7 +312,8 @@ static void stepFrame(unsigned long now) {
 // ================= Public interface =================
 
 void dinoStart(int buzzerPin) {
-  buzzer = buzzerPin;
+  musicBegin(buzzerPin);
+  musicStop();
   randomSeed(micros());
   resetRun();
   phase = PHASE_READY;
@@ -321,11 +324,14 @@ void dinoStart(int buzzerPin) {
 }
 
 DinoResult dinoUpdate(unsigned long now, int btnEvent) {
+  musicUpdate(now);
+
   switch (phase) {
     case PHASE_READY:
       if (btnEvent == 1) {          // short press: start running
         startRunning(now);
       } else if (btnEvent == 2) {   // long press: back to the menu
+        musicStop();
         return DINO_EXIT;
       }
       break;
@@ -353,6 +359,7 @@ DinoResult dinoUpdate(unsigned long now, int btnEvent) {
         startRunning(now);
         render();
       } else if (overArmed && btnEvent == 2) {   // long press: back to the menu
+        musicStop();
         return DINO_EXIT;
       }
       break;
