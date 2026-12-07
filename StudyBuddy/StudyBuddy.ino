@@ -1,6 +1,7 @@
 #include <Wire.h>
 #include "Arduino_SensorKit.h"
 #include "DinoGame.h"
+#include "src/sensors/SensorMonitor.h"
 
 // ================= Pin Definitions (Renamed to avoid UNO R4 macro clash) =================
 const int KNOB_PIN      = A0; // Rotary Potentiometer
@@ -15,11 +16,12 @@ enum SystemState {
   STATE_FOCUSING,   // Focus Timer Running
   STATE_PAUSED,     // Timer Paused
   STATE_TIME_UP,    // Timer Up / Ringing
-  STATE_GAME        // Dino Dash mini-game (DinoGame.cpp)
+  STATE_GAME,       // Dino Dash mini-game (DinoGame.cpp)
+  STATE_SENSORS     // Live sensor readings (src/sensors/SensorMonitor.cpp)
 };
 
 SystemState currentState = STATE_MENU;
-int menuIndex = 0; // 0: Focus Timer, 1: 10s Demo Mode, 2: Dino Dash game
+int menuIndex = 0; // 0: Focus Timer, 1: 10s Demo Mode, 2: Dino Dash game, 3: Sensor Monitor
 
 // ================= Button Short/Long Press Detection =================
 bool lastBtnState = LOW;
@@ -117,6 +119,11 @@ void loop() {
         goBackToMenu();
       }
       break;
+    case STATE_SENSORS:
+      if (monitorUpdate(now, btnEvent) == MONITOR_EXIT) {
+        goBackToMenu();
+      }
+      break;
   }
 
   // The game paces its own frames and needs quick button reads, so skip the delay there
@@ -128,8 +135,8 @@ void loop() {
 // ================= State Handling Functions =================
 
 void handleMenu(int btnEvent) {
-  // The knob range is split into three equal parts, one per menu item
-  int newIndex = constrain(lastStableKnob / 342, 0, 2);
+  // The knob range is split into four equal parts, one per menu item
+  int newIndex = constrain(lastStableKnob / 256, 0, 3);
   if (newIndex != menuIndex) {
     menuIndex = newIndex;
     playBeep(900, 15); 
@@ -142,11 +149,14 @@ void handleMenu(int btnEvent) {
   Oled.setCursor(0, 2);
   Oled.print(menuIndex == 0 ? "> Focus Timer   " : "  Focus Timer   ");
 
-  Oled.setCursor(0, 4);
+  Oled.setCursor(0, 3);
   Oled.print(menuIndex == 1 ? "> Demo (10s)    " : "  Demo (10s)    ");
 
-  Oled.setCursor(0, 6);
+  Oled.setCursor(0, 4);
   Oled.print(menuIndex == 2 ? "> Dino Dash     " : "  Dino Dash     ");
+
+  Oled.setCursor(0, 5);
+  Oled.print(menuIndex == 3 ? "> Sensor Monitor" : "  Sensor Monitor");
 
   if (btnEvent == 1) {
     playBeep(1400, 40);
@@ -163,9 +173,12 @@ void handleMenu(int btnEvent) {
       needWater = false;
       lastTickMs = millis();
       currentState = STATE_FOCUSING;
-    } else {
+    } else if (menuIndex == 2) {
       dinoStart(BUZZER_PIN);
       currentState = STATE_GAME;
+    } else {
+      monitorStart(BUZZER_PIN);
+      currentState = STATE_SENSORS;
     }
   }
 }
