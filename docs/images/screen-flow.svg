@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 690" width="1000" height="690">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="1000" height="690" fill="#ffffff"/>
+<text x="30" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" font-weight="700" text-anchor="start">Screens and controls</text>
+<text x="30" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Turn the knob to choose; short press to confirm. A long press (0.8 s) goes back to the menu from any screen.</text>
+<rect x="30" y="90" width="170" height="560" rx="12" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="115" y="360" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">MAIN MENU</text>
+<text x="115" y="380" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle">knob picks an item</text>
+<circle cx="200" cy="139.0" r="5" fill="#8250df"/>
+<text x="210" y="131.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8250df" font-weight="700" text-anchor="start">Focus Timer</text>
+<line x1="205" y1="139.0" x2="315" y2="139.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="200" cy="319.0" r="5" fill="#9a6700"/>
+<text x="210" y="311.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#9a6700" font-weight="700" text-anchor="start">Demo (10s)</text>
+<line x1="205" y1="319.0" x2="315" y2="319.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="200" cy="429.0" r="5" fill="#bc4c00"/>
+<text x="210" y="421.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#bc4c00" font-weight="700" text-anchor="start">Dino Dash</text>
+<line x1="205" y1="429.0" x2="315" y2="429.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<circle cx="200" cy="564.0" r="5" fill="#0969da"/>
+<text x="210" y="556.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#0969da" font-weight="700" text-anchor="start">Sensor Monitor</text>
+<line x1="205" y1="564.0" x2="315" y2="564.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="315" y="110" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="315" y="110" width="6" height="58" rx="3" fill="#8250df"/>
+<text x="331" y="136.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Set focus time</text>
+<text x="331" y="154.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">knob: 1 - 60 min</text>
+<rect x="555" y="110" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="555" y="110" width="6" height="58" rx="3" fill="#8250df"/>
+<text x="571" y="136.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Focusing</text>
+<text x="571" y="154.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">countdown runs</text>
+<rect x="795" y="110" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="795" y="110" width="6" height="58" rx="3" fill="#8250df"/>
+<text x="811" y="136.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Time&#x27;s up!</text>
+<text x="811" y="154.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">alarm; any press = menu</text>
+<rect x="555" y="198" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="555" y="198" width="6" height="58" rx="3" fill="#8250df"/>
+<text x="571" y="224.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Paused</text>
+<text x="571" y="242.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">countdown stopped</text>
+<line x1="500" y1="139.0" x2="555" y2="139.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="527.5" y="132.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">short</text>
+<line x1="740" y1="139.0" x2="795" y2="139.0" stroke="#57606a" stroke-width="1.6" stroke-dasharray="2 4" marker-end="url(#arrow)"/>
+<text x="767.5" y="132.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">time ends</text>
+<line x1="622.5" y1="168" x2="622.5" y2="198" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="592.5" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">short</text>
+<line x1="672.5" y1="198" x2="672.5" y2="168" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="702.5" y="188" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">short</text>
+<rect x="315" y="290" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="315" y="290" width="6" height="58" rx="3" fill="#9a6700"/>
+<text x="331" y="316.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Demo countdown</text>
+<text x="331" y="334.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">10 s; LED blinks at 6 s</text>
+<rect x="555" y="290" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="555" y="290" width="6" height="58" rx="3" fill="#9a6700"/>
+<text x="571" y="316.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Time&#x27;s up!</text>
+<text x="571" y="334.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">alarm; any press = menu</text>
+<line x1="500" y1="319.0" x2="555" y2="319.0" stroke="#57606a" stroke-width="1.6" stroke-dasharray="2 4" marker-end="url(#arrow)"/>
+<text x="527.5" y="312.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">time ends</text>
+<rect x="315" y="400" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="315" y="400" width="6" height="58" rx="3" fill="#bc4c00"/>
+<text x="331" y="426.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Ready</text>
+<text x="331" y="444.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">short press to start</text>
+<rect x="555" y="400" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="555" y="400" width="6" height="58" rx="3" fill="#bc4c00"/>
+<text x="571" y="426.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Running</text>
+<text x="571" y="444.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">press = jump; music</text>
+<rect x="795" y="400" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="795" y="400" width="6" height="58" rx="3" fill="#bc4c00"/>
+<text x="811" y="426.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Game over</text>
+<text x="811" y="444.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">lose sound; hi score</text>
+<line x1="500" y1="429.0" x2="555" y2="429.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="527.5" y="422.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">short</text>
+<line x1="740" y1="429.0" x2="795" y2="429.0" stroke="#57606a" stroke-width="1.6" stroke-dasharray="2 4" marker-end="url(#arrow)"/>
+<text x="767.5" y="422.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">hit a rock</text>
+<path d="M887.5,458 C887.5,508 647.5,508 647.5,462" fill="none" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="767.5" y="510" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">short = retry</text>
+<rect x="315" y="535" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="315" y="535" width="6" height="58" rx="3" fill="#0969da"/>
+<text x="331" y="561.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Temp &amp; humidity</text>
+<text x="331" y="579.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">page 1/3</text>
+<rect x="555" y="535" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="555" y="535" width="6" height="58" rx="3" fill="#0969da"/>
+<text x="571" y="561.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Air pressure</text>
+<text x="571" y="579.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">page 2/3</text>
+<rect x="795" y="535" width="185" height="58" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="795" y="535" width="6" height="58" rx="3" fill="#0969da"/>
+<text x="811" y="561.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Acceleration</text>
+<text x="811" y="579.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">page 3/3</text>
+<line x1="500" y1="564.0" x2="555" y2="564.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="527.5" y="557.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">short</text>
+<line x1="740" y1="564.0" x2="795" y2="564.0" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="767.5" y="557.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">short</text>
+<path d="M887.5,593 C887.5,648 407.5,648 407.5,597" fill="none" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="647.5" y="645" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="middle" font-style="italic">short</text>
+<line x1="30" y1="674" x2="60" y2="674" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<text x="68" y="678" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">button press</text>
+<line x1="180" y1="674" x2="210" y2="674" stroke="#57606a" stroke-width="1.6" stroke-dasharray="2 4" marker-end="url(#arrow)"/>
+<text x="218" y="678" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">happens by itself</text>
+</svg>

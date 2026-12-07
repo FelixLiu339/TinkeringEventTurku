@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 600" width="980" height="600">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="980" height="600" fill="#ffffff"/>
+<text x="30" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" font-weight="700" text-anchor="start">Code structure</text>
+<text x="30" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Each feature is its own module with a start() and an update() function that the main loop calls.</text>
+<rect x="30" y="80" width="920" height="110" rx="12" fill="#f6f8fa" stroke="#1f2328" stroke-width="2"/>
+<text x="50" y="108" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#1f2328" font-weight="700" text-anchor="start">StudyBuddy.ino</text>
+<text x="50" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#1f2328" font-weight="normal" text-anchor="start">loop(): read knob  &gt;  checkButton() gives event 0-3  &gt;  drink-water reminder  &gt;  run the current screen</text>
+<rect x="50" y="145" width="118" height="30" rx="6" fill="#fff" stroke="#1f2328" stroke-width="1.5"/>
+<text x="109" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#1f2328" font-weight="600" text-anchor="middle">Menu</text>
+<rect x="180" y="145" width="118" height="30" rx="6" fill="#fff" stroke="#8250df" stroke-width="1.5"/>
+<text x="239" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8250df" font-weight="600" text-anchor="middle">Focus timer</text>
+<rect x="310" y="145" width="118" height="30" rx="6" fill="#fff" stroke="#8250df" stroke-width="1.5"/>
+<text x="369" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8250df" font-weight="600" text-anchor="middle">Paused</text>
+<rect x="440" y="145" width="118" height="30" rx="6" fill="#fff" stroke="#8250df" stroke-width="1.5"/>
+<text x="499" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#8250df" font-weight="600" text-anchor="middle">Time&#x27;s up</text>
+<text x="580" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start" font-style="italic">screens built into the sketch</text>
+<rect x="30" y="230" width="300" height="80" rx="10" fill="#fff" stroke="#bc4c00" stroke-width="1.8"/>
+<text x="44" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#bc4c00" font-weight="700" text-anchor="start">DinoGame.cpp</text>
+<text x="44" y="274" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">dinoStart() / dinoUpdate()</text>
+<text x="44" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">the endless-runner game</text>
+<rect x="30" y="350" width="300" height="80" rx="10" fill="#fff" stroke="#1a7f37" stroke-width="1.8"/>
+<text x="44" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#1a7f37" font-weight="700" text-anchor="start">src/audio/</text>
+<text x="44" y="394" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">MusicPlayer: plays tunes without delay()</text>
+<text x="44" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Tunes: battle theme, lose sound</text>
+<rect x="380" y="230" width="570" height="80" rx="10" fill="#fff" stroke="#0969da" stroke-width="1.8"/>
+<text x="394" y="254" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#0969da" font-weight="700" text-anchor="start">src/sensors/SensorMonitor.cpp</text>
+<text x="394" y="274" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">monitorStart() / monitorUpdate()</text>
+<text x="394" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">three pages of live readings; only the page on screen reads its sensor</text>
+<rect x="380" y="350" width="184" height="80" rx="10" fill="#fff" stroke="#0969da" stroke-width="1.8"/>
+<text x="394" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" font-weight="700" text-anchor="start">temperature_humidity/</text>
+<text x="394" y="394" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">TempHumiditySensor</text>
+<text x="394" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">(DHT20)</text>
+<rect x="573" y="350" width="184" height="80" rx="10" fill="#fff" stroke="#0969da" stroke-width="1.8"/>
+<text x="587" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" font-weight="700" text-anchor="start">pressure/</text>
+<text x="587" y="394" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">PressureSensor</text>
+<text x="587" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">(BMP280)</text>
+<rect x="766" y="350" width="184" height="80" rx="10" fill="#fff" stroke="#0969da" stroke-width="1.8"/>
+<text x="780" y="374" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#0969da" font-weight="700" text-anchor="start">acceleration/</text>
+<text x="780" y="394" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">AccelSensor</text>
+<text x="780" y="411" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">(LIS3DHTR)</text>
+<line x1="180" y1="190" x2="180" y2="230" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="665" y1="190" x2="665" y2="230" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="180" y1="310" x2="180" y2="350" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="665" y1="310" x2="472" y2="350" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="665" y1="310" x2="665" y2="350" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="665" y1="310" x2="858" y2="350" stroke="#57606a" stroke-width="1.6" marker-end="url(#arrow)"/>
+<rect x="30" y="470" width="920" height="50" rx="10" fill="#fff" stroke="#424a53" stroke-width="1.5"/>
+<text x="50" y="500" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" fill="#424a53" font-weight="700" text-anchor="start">Arduino_SensorKit library</text>
+<text x="300" y="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Oled  ·  Environment_I2C  ·  Pressure  ·  Accelerometer       + Arduino core: millis(), tone(), digitalRead()</text>
+<line x1="180" y1="430" x2="180" y2="470" stroke="#d0d7de" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="472" y1="430" x2="472" y2="470" stroke="#d0d7de" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="665" y1="430" x2="665" y2="470" stroke="#d0d7de" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="858" y1="430" x2="858" y2="470" stroke="#d0d7de" stroke-width="1.6" marker-end="url(#arrow)"/>
+<line x1="355" y1="190" x2="355" y2="470" stroke="#d0d7de" stroke-width="1.6" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+<text x="347" y="455" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" fill="#57606a" font-weight="normal" text-anchor="end" font-style="italic">display, buzzer, button</text>
+<rect x="30" y="540" width="920" height="40" rx="10" fill="#eef6f2" stroke="#2f6f5e" stroke-width="1.5"/>
+<text x="490" y="565" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#2f6f5e" font-weight="600" text-anchor="middle">Hardware: UNO R4 Minima + Sensor Kit Base (OLED, button, knob, buzzer, LED, sensors)</text>
+<line x1="490" y1="520" x2="490" y2="540" stroke="#2f6f5e" stroke-width="1.6"/>
+</svg>

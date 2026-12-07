@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="960" height="560" fill="#ffffff"/>
+<text x="30" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#1f2328" font-weight="700" text-anchor="start">Study Buddy hardware: Arduino UNO R4 Minima on the Arduino Sensor Kit Base</text>
+<text x="30" y="60" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="start">Every module is already wired by the Sensor Kit Base&#x27;s circuit board: no cables needed.</text>
+<rect x="360" y="100" width="240" height="420" rx="14" fill="#eef6f2" stroke="#2f6f5e" stroke-width="2"/>
+<text x="480.0" y="134" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#1f2328" font-weight="700" text-anchor="middle">Arduino UNO R4 Minima</text>
+<text x="480.0" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a" font-weight="normal" text-anchor="middle">on the Sensor Kit Base</text>
+<rect x="358" y="176" width="46" height="28" rx="6" fill="#fff" stroke="#2f6f5e" stroke-width="1.5"/>
+<text x="381" y="195" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328" font-weight="700" text-anchor="middle">A0</text>
+<line x1="300" y1="190" x2="358" y2="190" stroke="#2f6f5e" stroke-width="2"/>
+<rect x="40" y="160" width="260" height="60" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="40" y="160" width="6" height="60" rx="3" fill="#1f2328"/>
+<text x="56" y="187.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Rotary knob</text>
+<text x="56" y="205.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">pick menu items, set focus time</text>
+<rect x="358" y="256" width="46" height="28" rx="6" fill="#fff" stroke="#2f6f5e" stroke-width="1.5"/>
+<text x="381" y="275" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328" font-weight="700" text-anchor="middle">D4</text>
+<line x1="300" y1="270" x2="358" y2="270" stroke="#2f6f5e" stroke-width="2"/>
+<rect x="40" y="240" width="260" height="60" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="40" y="240" width="6" height="60" rx="3" fill="#1f2328"/>
+<text x="56" y="267.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Button</text>
+<text x="56" y="285.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">short / long press</text>
+<rect x="358" y="336" width="46" height="28" rx="6" fill="#fff" stroke="#2f6f5e" stroke-width="1.5"/>
+<text x="381" y="355" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328" font-weight="700" text-anchor="middle">D5</text>
+<line x1="300" y1="350" x2="358" y2="350" stroke="#2f6f5e" stroke-width="2"/>
+<rect x="40" y="320" width="260" height="60" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="40" y="320" width="6" height="60" rx="3" fill="#1a7f37"/>
+<text x="56" y="347.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Buzzer</text>
+<text x="56" y="365.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">beeps and music</text>
+<rect x="358" y="416" width="46" height="28" rx="6" fill="#fff" stroke="#2f6f5e" stroke-width="1.5"/>
+<text x="381" y="435" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#1f2328" font-weight="700" text-anchor="middle">D6</text>
+<line x1="300" y1="430" x2="358" y2="430" stroke="#2f6f5e" stroke-width="2"/>
+<rect x="40" y="400" width="260" height="60" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="40" y="400" width="6" height="60" rx="3" fill="#cf222e"/>
+<text x="56" y="427.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">Red LED</text>
+<text x="56" y="445.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">drink-water reminder</text>
+<text x="40" y="500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="600" text-anchor="start">Also on the kit, not used yet:</text>
+<text x="40" y="518" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">light sensor (A3), sound sensor (A2)</text>
+<rect x="556" y="280" width="46" height="60" rx="6" fill="#fff" stroke="#2f6f5e" stroke-width="1.5"/>
+<text x="579" y="306" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#1f2328" font-weight="700" text-anchor="middle">SDA</text>
+<text x="579" y="322" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#1f2328" font-weight="700" text-anchor="middle">SCL</text>
+<line x1="602" y1="310" x2="650" y2="310" stroke="#2f6f5e" stroke-width="3"/>
+<line x1="650" y1="170" x2="650" y2="450" stroke="#2f6f5e" stroke-width="3"/>
+<text x="650" y="158" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#2f6f5e" font-weight="700" text-anchor="middle">I2C bus</text>
+<line x1="650" y1="200" x2="680" y2="200" stroke="#2f6f5e" stroke-width="3"/>
+<rect x="680" y="170" width="250" height="60" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="680" y="170" width="6" height="60" rx="3" fill="#1f2328"/>
+<text x="696" y="197.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">OLED display</text>
+<text x="696" y="215.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">0.96&quot;, 128 x 64 pixels</text>
+<text x="920" y="190" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#57606a" font-weight="600" text-anchor="end">0x3C</text>
+<line x1="650" y1="283" x2="680" y2="283" stroke="#2f6f5e" stroke-width="3"/>
+<rect x="680" y="253" width="250" height="60" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="680" y="253" width="6" height="60" rx="3" fill="#0969da"/>
+<text x="696" y="280.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">DHT20</text>
+<text x="696" y="298.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">temperature + humidity</text>
+<text x="920" y="273" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#57606a" font-weight="600" text-anchor="end">0x38</text>
+<line x1="650" y1="366" x2="680" y2="366" stroke="#2f6f5e" stroke-width="3"/>
+<rect x="680" y="336" width="250" height="60" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="680" y="336" width="6" height="60" rx="3" fill="#0969da"/>
+<text x="696" y="363.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">BMP280</text>
+<text x="696" y="381.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">air pressure</text>
+<text x="920" y="356" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#57606a" font-weight="600" text-anchor="end">0x77</text>
+<line x1="650" y1="450" x2="680" y2="450" stroke="#2f6f5e" stroke-width="3"/>
+<rect x="680" y="420" width="250" height="60" rx="8" fill="#fff" stroke="#d0d7de" stroke-width="1.5"/>
+<rect x="680" y="420" width="6" height="60" rx="3" fill="#0969da"/>
+<text x="696" y="447.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" fill="#1f2328" font-weight="600" text-anchor="start">LIS3DHTR</text>
+<text x="696" y="465.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">acceleration, 3 axes</text>
+<text x="920" y="440" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" fill="#57606a" font-weight="600" text-anchor="end">0x19</text>
+<text x="680" y="515" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Numbers on the right are I2C addresses.</text>
+<text x="680" y="533" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">Older kits have a DHT11 on D3 instead of the DHT20.</text>
+</svg>

@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 393" width="1060" height="393">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#57606a"/></marker></defs>
+<rect width="1060" height="393" fill="#ffffff"/>
+<text x="30" y="32" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" fill="#1f2328" font-weight="700" text-anchor="start">Battle theme (src/audio/Tunes.cpp): each block is one note; left to right is time</text>
+<text x="30" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">150 BPM in D minor. One column = a sixteenth note (100 ms). The loop repeats every 8 bars, about 13 seconds.</text>
+<rect x="70" y="312" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="321" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">C#4</text>
+<rect x="70" y="301" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="310" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">D4</text>
+<rect x="70" y="290" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="299" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">Eb4</text>
+<rect x="70" y="279" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="288" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">E4</text>
+<rect x="70" y="268" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="277" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">F4</text>
+<rect x="70" y="257" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="266" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">F#4</text>
+<rect x="70" y="246" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="255" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">G4</text>
+<rect x="70" y="235" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="244" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">G#4</text>
+<rect x="70" y="224" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="233" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">A4</text>
+<rect x="70" y="213" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">Bb4</text>
+<rect x="70" y="202" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="211" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">B4</text>
+<rect x="70" y="191" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="200" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">C5</text>
+<rect x="70" y="180" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="189" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">C#5</text>
+<rect x="70" y="169" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">D5</text>
+<rect x="70" y="158" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="167" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">Eb5</text>
+<rect x="70" y="147" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">E5</text>
+<rect x="70" y="136" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="145" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">F5</text>
+<rect x="70" y="125" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="134" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">F#5</text>
+<rect x="70" y="114" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="123" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">G5</text>
+<rect x="70" y="103" width="960.0" height="11" fill="#f3f4f6"/>
+<text x="62" y="112" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">G#5</text>
+<rect x="70" y="92" width="960.0" height="11" fill="#ffffff"/>
+<text x="62" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#57606a" font-weight="normal" text-anchor="end">A5</text>
+<line x1="70.0" y1="86" x2="70.0" y2="323" stroke="#8c959f" stroke-width="1"/>
+<text x="130.0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a" font-weight="normal" text-anchor="middle">bar 1</text>
+<line x1="190.0" y1="86" x2="190.0" y2="323" stroke="#d0d7de" stroke-width="1"/>
+<text x="250.0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a" font-weight="normal" text-anchor="middle">bar 2</text>
+<line x1="310.0" y1="86" x2="310.0" y2="323" stroke="#d0d7de" stroke-width="1"/>
+<text x="370.0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a" font-weight="normal" text-anchor="middle">bar 3</text>
+<line x1="430.0" y1="86" x2="430.0" y2="323" stroke="#d0d7de" stroke-width="1"/>
+<text x="490.0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a" font-weight="normal" text-anchor="middle">bar 4</text>
+<line x1="550.0" y1="86" x2="550.0" y2="323" stroke="#8c959f" stroke-width="1"/>
+<text x="610.0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a" font-weight="normal" text-anchor="middle">bar 5</text>
+<line x1="670.0" y1="86" x2="670.0" y2="323" stroke="#d0d7de" stroke-width="1"/>
+<text x="730.0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a" font-weight="normal" text-anchor="middle">bar 6</text>
+<line x1="790.0" y1="86" x2="790.0" y2="323" stroke="#d0d7de" stroke-width="1"/>
+<text x="850.0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a" font-weight="normal" text-anchor="middle">bar 7</text>
+<line x1="910.0" y1="86" x2="910.0" y2="323" stroke="#d0d7de" stroke-width="1"/>
+<text x="970.0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" fill="#57606a" font-weight="normal" text-anchor="middle">bar 8</text>
+<line x1="1030.0" y1="86" x2="1030.0" y2="323" stroke="#8c959f" stroke-width="1"/>
+<rect x="70.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="85.8" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="93.3" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="100.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="115.8" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="123.3" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="130.8" y="269" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="145.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="160.8" y="280" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="175.8" y="313" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="190.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="205.8" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="213.3" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="220.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="235.8" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="243.3" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="250.8" y="214" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="265.8" y="225" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="280.8" y="247" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="295.8" y="225" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="310.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="325.8" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="333.3" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="340.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="355.8" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="363.3" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="370.8" y="269" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="385.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="400.8" y="280" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="415.8" y="313" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="430.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="445.8" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="453.3" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="460.8" y="302" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="475.8" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="483.3" y="302" width="5.9" height="9" rx="2" fill="#bc4c00"/>
+<rect x="490.8" y="269" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="505.8" y="247" width="13.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="520.8" y="225" width="28.4" height="9" rx="2" fill="#bc4c00"/>
+<rect x="550.8" y="170" width="43.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="595.8" y="225" width="13.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="610.8" y="137" width="28.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="640.8" y="148" width="28.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="670.8" y="170" width="13.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="685.8" y="192" width="13.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="700.8" y="214" width="28.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="730.8" y="225" width="43.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="790.8" y="170" width="43.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="835.8" y="225" width="13.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="850.8" y="137" width="28.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="880.8" y="115" width="28.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="910.8" y="93" width="28.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="940.8" y="115" width="13.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="955.8" y="137" width="13.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="970.8" y="148" width="28.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="1000.8" y="181" width="28.4" height="9" rx="2" fill="#1a7f37"/>
+<rect x="70" y="336" width="12" height="12" rx="2" fill="#bc4c00"/>
+<text x="88" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">bars 1-4: war-drum rhythm on D</text>
+<rect x="330" y="336" width="12" height="12" rx="2" fill="#1a7f37"/>
+<text x="348" y="347" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" fill="#57606a" font-weight="normal" text-anchor="start">bars 5-8: melody; the last note leads back to the start</text>
+</svg>
